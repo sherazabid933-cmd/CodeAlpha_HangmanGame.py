@@ -1,0 +1,4 @@
+alice@example.com
+bob.smith@company.org
+hr@company.org
+manager@workplace.net

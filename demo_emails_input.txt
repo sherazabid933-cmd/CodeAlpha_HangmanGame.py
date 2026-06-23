@@ -1,0 +1,8 @@
+
+    Hello team,
+
+    Please reach out to alice@example.com or bob.smith@company.org
+    for the report. CC manager@workplace.net and hr@company.org.
+    Duplicates like alice@example.com should appear only once.
+    Invalid entries like @broken and noatsign.com are ignored.
+    
